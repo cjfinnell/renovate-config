@@ -51,6 +51,12 @@
     {
       "matchPackageNames": ["hashicorp/terraform"],
       "allowedVersions": "<=1.5.5"
+    },
+    {
+      "matchUpdateTypes": ["patch"],
+      "automerge": true,
+      "automergeType": "pr",
+      "platformAutomerge": true
     }
   ]
 }
